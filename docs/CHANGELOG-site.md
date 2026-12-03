@@ -37,3 +37,14 @@
 
 ## 14/11 (icônes renard bleu ciel, branche icones-bleu-ciel, NON publié)
 - Favicon, apple-touch-icon, icon-192/512 = renard fond bleu ciel. En-tête et image de partage inchangés (demande de Maëlys).
+
+## 03/12/2026 – Page gâche électrique enrichie (objectif page 1)
+- /gache-electrique-cannes/ : sections pose étape par étape, solution selon l'accès (portillon, porte de hall, porte vitrée/ventouse, portail motorisé), signes de remplacement, photos à envoyer, quartiers et communes. FAQ 6 → 10 questions (JSON-LD à jour). Meta description revue. Carte visite 60 / 70 / 80 € (Grasse manquait). Bloc « Un autre besoin » : portail/volet/interphone à la place de rénovation.
+- Liens internes avec l'ancre « pose de gâche électrique » : accueil (liens + FAQ), portail/volet/interphone, 8 pages villes. Aucun prix ni photo ajouté.
+
+## 03/12/2026 – Pages villes rendues uniques (branche claude/project-thread-t54byj)
+- 8 pages villes : intro propre à chaque commune (quartiers, types de logements), pannes courantes adaptées, petits travaux adaptés, nouvelle section « Venir chez vous » (accès depuis Cannes, code/stationnement), 1 question FAQ propre à la ville (FAQ JSON-LD mise à jour). Question générique « diagnostic » retirée (déjà couverte). Ressemblance moyenne entre pages : 89 % → 67 %.
+- Théoule : vraies réalisations (broyeur + 2 chauffe-eau). Grasse : contacteur remplacé (photo après seulement) + extrait avis PagesJaunes du client.
+- JSON-LD Service : « rénovation » retiré, zone = la commune seule.
+- Liens internes vers les villes : accueil (tuile broyeur → Théoule), installation (broyeur → Théoule), dépannage (noms de villes en liens), mise en sécurité (bloc « Dans votre commune »).
+- Basé sur la PR #17 (liens « pose de gâche électrique » gardés).
